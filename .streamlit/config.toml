@@ -1,0 +1,5 @@
+[theme]
+backgroundColor = "#f0f4f8"
+
+[theme.sidebar]
+backgroundColor = "#F5FAFF"
