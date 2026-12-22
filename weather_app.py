@@ -12,8 +12,8 @@ pg = st.navigation([
         title="Hottest City",
 	),
     st.Page(
-			"forecast_weather.py",
-			title="Forcast Weather",
+			"weather_trend.py",
+			title="Weather Trend",
 	)
 ])
 pg.run()
