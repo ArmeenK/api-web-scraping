@@ -2,9 +2,11 @@
 
 A Python weather app built with Streamlit and the free [Open-Meteo](https://open-meteo.com/) API (no API key needed). It started as a Jupyter notebook for practicing APIs and grew into a three-page web app.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** https://weather-explorer-app.streamlit.app/
 
-_Add a screenshot of each page here._
+![Current Weather page](screenshots/current.png)
+![Hottest City page](screenshots/hottest.png)
+![Weather Trend page](screenshots/trend.png)
 
 ## Features
 
