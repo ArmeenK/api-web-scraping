@@ -5,7 +5,9 @@ A Python weather app built with Streamlit and the free [Open-Meteo](https://open
 **Live demo:** https://weather-explorer-app.streamlit.app/
 
 ![Current Weather page](screenshots/current.png)
+
 ![Hottest City page](screenshots/hottest.png)
+
 ![Weather Trend page](screenshots/trend.png)
 
 ## Features
